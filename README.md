@@ -12,7 +12,7 @@
 --->
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=2000&pause=500&color=00FFCC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=%3E_+SYSTEM_ACTIVE" alt="System Active" />
+  <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=24&duration=2000&pause=500&color=00FFCC&center=true&vCenter=true&repeat=false&width=500&height=40&lines=%3E_+Glad+to+see+you+here" alt="Greetings" />
 </p>
 
 <h1 align="center">
